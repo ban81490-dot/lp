@@ -1,0 +1,55 @@
+@charset "UTF-8";
+body{
+  margin:0px;
+  background-image:url(images/background.png);
+ 
+
+}
+.images1 {
+  background-image: url(images/image1.jpg) ;
+  background-repeat: no-repeat;
+  background-size: 100vw;
+  max-height: 300px;
+  
+}
+.kuhaku{
+  padding: 20px 0;
+}
+
+.b {
+  color:#3d77ff;
+  text-align: center;
+  padding: 4.2rem 0rem;
+  line-height: 1.5rem;
+  height:200px;
+}
+
+.main{
+  margin:0px 40px;
+  background-color: rgba(235, 241, 238, 0.80);
+  background-size: auto;
+  padding:5px 10px;
+  border-radius: 15px;
+  border:2px solid #eee;
+}
+
+h2{
+  font-size: 20px;
+  margin: 20px 0px;
+  text-align: center;
+}
+.disc{
+border-radius: 100%;
+
+
+}
+.hikei{
+  background-color: #7fe364;
+  background-size: auto;
+  background:fixed;
+}
+/*list*/
+li{
+  list-style: none ;
+  padding-bottom: 50px;
+}
